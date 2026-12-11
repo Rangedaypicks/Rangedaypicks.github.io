@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golf Stocking Stuffers Golfers Will Actually Use | Range Day Picks</title>
+  <meta name="description" content="Small, useful golf stocking stuffers: club brushes, ball markers, tees, gloves, and other things every golfer uses and keeps running out of.">
+  <style>
+    :root {
+      --green: #1f5133;
+      --green-dark: #143a24;
+      --green-light: #e8f1ea;
+      --sand: #f6f1e6;
+      --gold: #8a6d3b;
+      --text: #1d2420;
+      --muted: #5b665f;
+      --white: #ffffff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text); background: var(--white); line-height: 1.65;
+    }
+    a { color: var(--green); }
+    img { max-width: 100%; display: block; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .narrow { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+
+    .disclosure-bar {
+      background: var(--green-dark); color: #dfe9e2;
+      font-size: 0.85rem; text-align: center; padding: 8px 20px;
+    }
+    header { border-bottom: 1px solid #e5e9e6; }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 16px; flex-wrap: wrap; }
+    .logo { font-weight: 800; font-size: 1.3rem; color: var(--green-dark); text-decoration: none; letter-spacing: -0.02em; }
+    .logo span { color: var(--gold); }
+    .nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; }
+    .nav a.link { text-decoration: none; color: var(--text); font-weight: 500; }
+    .nav a.link:hover { color: var(--green); }
+
+    .breadcrumb { font-size: 0.85rem; color: var(--muted); padding-top: 20px; }
+    .breadcrumb a { color: var(--muted); }
+
+    .page-hero { padding: 28px 0 40px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; font-weight: 700; color: var(--gold); }
+    .page-hero h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1.15; letter-spacing: -0.03em; color: var(--green-dark); margin-top: 8px; }
+    .page-hero p { font-size: 1.1rem; color: var(--muted); margin-top: 14px; }
+    .updated { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
+
+    .quick {
+      background: var(--green-light); border-radius: var(--radius);
+      padding: 24px 26px; margin-bottom: 48px;
+    }
+    .quick h2 { font-size: 1.15rem; color: var(--green-dark); margin-bottom: 10px; }
+    .quick ol { padding-left: 20px; }
+    .quick li { margin-bottom: 4px; }
+    .quick a { font-weight: 600; text-decoration: none; }
+    .quick a:hover { text-decoration: underline; }
+
+    .group-title {
+      font-size: 1.5rem; color: var(--green-dark); letter-spacing: -0.02em;
+      margin: 48px 0 6px; padding-top: 8px; border-top: 2px solid var(--green-light);
+    }
+    .group-intro { color: var(--muted); margin-bottom: 22px; }
+
+    .pick {
+      display: grid; grid-template-columns: 200px 1fr; gap: 24px;
+      border: 1px solid #e3e8e4; border-radius: var(--radius);
+      padding: 22px; margin-bottom: 22px; background: var(--white);
+    }
+    .pick-img {
+      background: var(--green-light); border-radius: 10px;
+      aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center;
+      font-size: 3.4rem; overflow: hidden;
+    }
+    .pick-img img { width: 100%; height: 100%; object-fit: contain; background: var(--white); }
+    .pick .num { font-size: 0.8rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.06em; }
+    .pick h3 { font-size: 1.25rem; margin: 2px 0 8px; color: var(--text); }
+    .pick p { color: var(--muted); margin-bottom: 10px; }
+    .best-for { font-size: 0.92rem; }
+    .best-for strong { color: var(--green-dark); }
+    .btn {
+      display: inline-block; margin-top: 8px; padding: 11px 22px; border-radius: 999px;
+      background: var(--green); color: var(--white); font-weight: 600; text-decoration: none;
+    }
+    .btn:hover { background: var(--green-dark); }
+
+    .tip-box {
+      background: var(--sand); border-radius: var(--radius);
+      padding: 22px 26px; margin: 40px 0;
+    }
+    .tip-box h2 { font-size: 1.15rem; color: var(--green-dark); margin-bottom: 8px; }
+    .tip-box ul { padding-left: 20px; color: var(--muted); }
+    .tip-box li { margin-bottom: 6px; }
+
+    .more { padding: 20px 0 60px; }
+    .more h2 { font-size: 1.3rem; color: var(--green-dark); margin-bottom: 14px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill { background: var(--white); border: 1px solid #e0d8c6; padding: 9px 16px; border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 500; }
+    .pill:hover { border-color: var(--green); color: var(--green); }
+
+    footer { background: var(--green-dark); color: #cfdcd3; padding: 40px 0; font-size: 0.9rem; }
+    footer a { color: var(--white); }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 18px; }
+    footer p { margin-bottom: 10px; max-width: 760px; }
+
+    @media (max-width: 640px) {
+      .pick { grid-template-columns: 1fr; }
+      .pick-img { max-width: 220px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="disclosure-bar">
+    As an Amazon Associate, I earn from qualifying purchases. This doesn't change the price you pay.
+  </div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="index.html">Range Day <span>Picks</span></a>
+      <nav>
+        <ul>
+          <li><a class="link" href="index.html#categories">Practice gear</a></li>
+          <li><a class="link" href="index.html#gifts">Gift guides</a></li>
+          <li><a class="link" href="index.html#tips">Buying tips</a></li>
+          <li><a class="link" href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="narrow">
+      <p class="breadcrumb"><a href="index.html">Home</a> › <a href="index.html#gifts">Gift guides</a> › Stocking stuffers</p>
+
+      <section class="page-hero">
+        <p class="eyebrow">Gift guide</p>
+        <h1>Golf Stocking Stuffers Golfers Will Actually Use</h1>
+        <p>The best golf stocking stuffers are the small things every golfer uses, loses, and wears out: tees, gloves, ball markers, club brushes. They fit in a stocking, and none of them will end up in a junk drawer.</p>
+        <p class="updated">Updated December 2026</p>
+      </section>
+
+      <div class="quick">
+        <h2>Quick picks</h2>
+        <ol>
+          <li><a href="#club-brush">Club brush and groove cleaner</a> — most useful</li>
+          <li><a href="#golf-glove">Golf glove</a> — something they always need</li>
+          <li><a href="#tees">Bamboo or plastic tees (big pack)</a> — best cheap stuffer</li>
+          <li><a href="#golf-balls">A dozen golf balls</a> — always a hit</li>
+          <li><a href="#ball-stamp">Golf ball stamp or marker</a> — most personal</li>
+          <li><a href="#divot-set">Divot tool and ball marker set</a> — best metal upgrade</li>
+          <li><a href="#golf-towel">Magnetic golf towel</a> — best everyday upgrade</li>
+          <li><a href="#impact-tape">Impact tape</a> — best for range rats</li>
+        </ol>
+      </div>
+
+      <!-- HOW TO FILL IN EACH PICK (visitors can't see this note):
+           Replace PASTE-LINK-1 through PASTE-LINK-5 with your Amazon SiteStripe links.
+           Add the brand after the colon in each heading.
+           Do not type prices on the page. -->
+
+      <h2 class="group-title">Things every golfer runs out of</h2>
+      <p class="group-intro">Golfers go through these all season. Extras never go to waste.</p>
+      <article class="pick" id="club-brush">
+        <div class="pick-img">🪥</div>
+        <div>
+          <p class="num">Pick #1</p>
+          <h3>Club brush and groove cleaner: Caddy Splash</h3>
+          <p>A brush with stiff bristles and a pointed tool for cleaning dirt out of the grooves. Clean grooves grip the ball better, especially on wedge shots. Look for one with a retractable cord that clips to the bag.</p>
+          <p class="best-for"><strong>Best for:</strong> every golfer, at every level.</p>
+          <a class="btn" href="https://link.amazon/B044CtV0j" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+        </div>
+      </article>
+      <article class="pick" id="golf-glove">
+        <div class="pick-img">🧤</div>
+        <div>
+          <p class="num">Pick #2</p>
+          <h3>Golf glove: FootJoy</h3>
+          <p>Gloves wear out fast, and most golfers keep playing in one that's past its prime. Check their size and whether they're right- or left-handed. A right-handed golfer wears the glove on the left hand.</p>
+          <p class="best-for"><strong>Best for:</strong> the golfer whose glove has a hole in it.</p>
+          <a class="btn" href="https://link.amazon/B0c5ZEVYZ" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+        </div>
+      </article>
+      <article class="pick" id="tees">
+        <div class="pick-img">📍</div>
+        <div>
+          <p class="num">Pick #3</p>
+          <h3>Big pack of golf tees: CHAMPKEY</h3>
+          <p>Tees break and get left on every tee box. A big pack of bamboo or durable plastic tees in a couple of heights lasts the whole season.</p>
+          <p class="best-for"><strong>Best for:</strong> a cheap stuffer that always gets used.</p>
+          <a class="btn" href="https://link.amazon/A0gmrqy9S" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+        </div>
+      </article>
+      <article class="pick" id="golf-balls">
+        <div class="pick-img">⚪</div>
+        <div>
+          <p class="num">Pick #4</p>
+          <h3>A dozen golf balls: Callaway</h3>
+          <p>Golf balls are the gift golfers never turn down. If you know the brand they play, get that one. If not, a mid-priced soft ball works for most weekend golfers.</p>
+          <p class="best-for"><strong>Best for:</strong> anyone who loses a few balls every round.</p>
+          <a class="btn" href="https://link.amazon/B0hSFzZVa" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+        </div>
+      </article>
+      <article class="pick" id="ball-stamp">
+        <div class="pick-img">🖋️</div>
+        <div>
+          <p class="num">Pick #5</p>
+          <h3>Golf ball stamp or marker: Lihome</h3>
+          <p>Lets them mark their ball with initials or a design, so they can tell it apart from their playing partner's. The rules of golf recommend putting an identifying mark on your ball, and a custom mark feels personal.</p>
+          <p class="best-for"><strong>Best for:</strong> the golfer who has everything.</p>
+          <a class="btn" href="https://link.amazon/B06td014V" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+        </div>
+      </article>
+
+      <h2 class="group-title">Small upgrades</h2>
+      <p class="group-intro">A little nicer than what they'd buy for themselves.</p>
+      <article class="pick" id="divot-set">
+        <div class="pick-img">🏷️</div>
+        <div>
+          <p class="num">Pick #6</p>
+          <h3>Divot tool and ball marker set: ASCENT</h3>
+          <p>A solid metal divot repair tool with a magnetic ball marker. Every golfer needs one, most lose theirs, and a nicer one feels like a real gift.</p>
+          <p class="best-for"><strong>Best for:</strong> secret Santa and gift exchanges.</p>
+          <a class="btn" href="https://link.amazon/B06j3ZzQI" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+        </div>
+      </article>
+      <article class="pick" id="golf-towel">
+        <div class="pick-img">🧺</div>
+        <div>
+          <p class="num">Pick #7</p>
+          <h3>Magnetic golf towel: Ghost Golf</h3>
+          <p>Sticks to the cart or clubhead instead of clipping to the bag, so it's always in reach and doesn't fall off.</p>
+          <p class="best-for"><strong>Best for:</strong> anyone who rides in a cart.</p>
+          <a class="btn" href="https://link.amazon/B04dKwPob" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+        </div>
+      </article>
+      <article class="pick" id="impact-tape">
+        <div class="pick-img">🎯</div>
+        <div>
+          <p class="num">Pick #8</p>
+          <h3>Impact tape: IJEKER</h3>
+          <p>Stick-on labels that show exactly where the ball hit the clubface. Off-center hits cost distance, and this makes it obvious what's going on.</p>
+          <p class="best-for"><strong>Best for:</strong> the golfer who hits a lot of range balls.</p>
+          <a class="btn" href="https://link.amazon/B084KoiTp" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+        </div>
+      </article>
+
+      <div class="tip-box">
+        <h2>Stocking stuffer tips</h2>
+        <ul>
+          <li><strong>Find out their glove size and ball brand</strong> by checking their golf bag. Those two details make a cheap gift feel thoughtful.</li>
+          <li><strong>Bundle a few small items together,</strong> like tees, a ball marker and a sleeve of balls, for a bigger-feeling gift.</li>
+          <li><strong>Need it by Christmas?</strong> Check the delivery date on Amazon before ordering.</li>
+        </ul>
+      </div>
+
+      <section class="more">
+        <h2>More golf gift guides</h2>
+        <div class="pills">
+          <a class="pill" href="gifts-under-50.html">Golf gifts under $50</a>
+          <a class="pill" href="gifts-for-dad.html">Golf gifts for dad</a>
+          <a class="pill" href="gifts-for-beginners.html">Gifts for new golfers</a>
+          <a class="pill" href="gifts-for-indoor-practice.html">Indoor practice gifts</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="disclosure.html">Affiliate disclosure</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p><strong>Affiliate disclosure:</strong> Range Day Picks is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate, I earn from qualifying purchases. Prices and availability are subject to change. The price on Amazon at the time of purchase applies.</p>
+      <p>Content on this site is for general information only. Check with a qualified professional before starting a new exercise program.</p>
+      <p>© 2026 Range Day Picks</p>
+    </div>
+  </footer>
+
+</body>
+</html>
