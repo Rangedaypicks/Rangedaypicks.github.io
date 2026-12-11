@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Range Day Picks | Golf Training Aids, Practice Gear and Gifts</title>
+  <meta name="description" content="Straightforward picks on golf training aids, home practice gear, golf fitness equipment, and gifts golfers actually use.">
+  <!-- Optional: add your Pinterest site verification meta tag here -->
+  <style>
+    :root {
+      --green: #1f5133;
+      --green-dark: #143a24;
+      --green-light: #e8f1ea;
+      --sand: #f6f1e6;
+      --text: #1d2420;
+      --muted: #5b665f;
+      --white: #ffffff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+    a { color: var(--green); }
+    img { max-width: 100%; display: block; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+    /* Disclosure bar */
+    .disclosure-bar {
+      background: var(--green-dark);
+      color: #dfe9e2;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 8px 20px;
+    }
+
+    /* Header */
+    header { border-bottom: 1px solid #e5e9e6; }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 0; gap: 16px; flex-wrap: wrap;
+    }
+    .logo {
+      font-weight: 800; font-size: 1.3rem; color: var(--green-dark);
+      text-decoration: none; letter-spacing: -0.02em;
+    }
+    .logo span { color: #8a6d3b; }
+    .nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; }
+    .nav a.link { text-decoration: none; color: var(--text); font-weight: 500; }
+    .nav a.link:hover { color: var(--green); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(160deg, var(--green-light) 0%, var(--sand) 100%);
+      padding: 72px 0 64px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.15; letter-spacing: -0.03em;
+      color: var(--green-dark); max-width: 760px;
+    }
+    .hero p.tagline {
+      font-size: 1.2rem; color: var(--muted);
+      margin-top: 16px; max-width: 640px;
+    }
+    .buttons { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 13px 24px; border-radius: 999px;
+      font-weight: 600; text-decoration: none; transition: transform 0.1s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--green); color: var(--white); }
+    .btn-primary:hover { background: var(--green-dark); }
+    .btn-secondary { background: var(--white); color: var(--green); border: 2px solid var(--green); }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    section h2 {
+      font-size: 1.9rem; letter-spacing: -0.02em;
+      color: var(--green-dark); margin-bottom: 8px;
+    }
+    .section-intro { color: var(--muted); margin-bottom: 32px; max-width: 640px; }
+
+    /* Category cards */
+    .grid {
+      display: grid; gap: 20px;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+    .card {
+      border: 1px solid #e3e8e4; border-radius: var(--radius);
+      overflow: hidden; background: var(--white);
+      display: flex; flex-direction: column;
+      transition: box-shadow 0.15s, transform 0.15s;
+    }
+    .card:hover { box-shadow: 0 8px 24px rgba(20, 58, 36, 0.12); transform: translateY(-2px); }
+    .card-img {
+      aspect-ratio: 4 / 3; background: var(--green-light);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3rem;
+    }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; }
+    .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 0.95rem; flex: 1; }
+    .card a.more { margin-top: 14px; font-weight: 600; text-decoration: none; }
+    .card a.more:hover { text-decoration: underline; }
+    .note { color: var(--muted); font-size: 0.9rem; margin-top: 24px; }
+
+    /* Gift band */
+    .gift-band { background: var(--sand); }
+    .gift-links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .pill {
+      background: var(--white); border: 1px solid #e0d8c6;
+      padding: 10px 18px; border-radius: 999px;
+      text-decoration: none; color: var(--text); font-weight: 500;
+    }
+    .pill:hover { border-color: var(--green); color: var(--green); }
+
+    /* Tips */
+    .tips { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .tip {
+      background: var(--green-light); border-radius: var(--radius); padding: 22px;
+    }
+    .tip h3 { color: var(--green-dark); margin-bottom: 6px; font-size: 1.05rem; }
+    .tip p { color: var(--muted); font-size: 0.95rem; }
+
+    /* Footer */
+    footer {
+      background: var(--green-dark); color: #cfdcd3;
+      padding: 40px 0; font-size: 0.9rem;
+    }
+    footer a { color: var(--white); }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 18px; }
+    footer p { margin-bottom: 10px; max-width: 760px; }
+  </style>
+</head>
+<body>
+
+  <div class="disclosure-bar">
+    As an Amazon Associate, I earn from qualifying purchases. This doesn't change the price you pay.
+  </div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="index.html">Range Day <span>Picks</span></a>
+      <nav>
+        <ul>
+          <li><a class="link" href="#categories">Practice gear</a></li>
+          <li><a class="link" href="#gifts">Gift guides</a></li>
+          <li><a class="link" href="#tips">Buying tips</a></li>
+          <li><a class="link" href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <h1>Better practice starts with the right gear.</h1>
+        <p class="tagline">Straightforward picks on training aids, home practice setups, and golf gifts, chosen for how much they actually help your game.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#categories">Browse practice gear</a>
+          <a class="btn btn-secondary" href="#gifts">Shop golf gifts</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories">
+      <div class="wrap">
+        <h2>Shop by category</h2>
+        <p class="section-intro">Gear for practicing at home, at the range, and getting your body ready to swing.</p>
+
+        <div class="grid">
+          <!-- To swap an emoji for a photo, replace the emoji inside .card-img with:
+               <img src="images/putting-mat.jpg" alt="Indoor putting mat"> -->
+          <div class="card">
+            <div class="card-img">⛳</div>
+            <div class="card-body">
+              <h3>Putting mats</h3>
+              <p>Indoor greens for practicing speed and start line, from compact mats to full-length setups.</p>
+              <a class="more" href="putting-mats.html">See putting mats →</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">🥅</div>
+            <div class="card-body">
+              <h3>Hitting nets and mats</h3>
+              <p>Garage and backyard setups for full swings, with options for tight spaces.</p>
+              <a class="more" href="hitting-nets.html">See hitting nets →</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">🏌️</div>
+            <div class="card-body">
+              <h3>Swing trainers</h3>
+              <p>Tempo sticks, weighted clubs, and alignment aids that give you real feedback.</p>
+              <a class="more" href="swing-trainers.html">See swing trainers →</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">📊</div>
+            <div class="card-body">
+              <h3>Launch monitors</h3>
+              <p>Personal launch monitors for tracking carry distance, ball speed, and gapping.</p>
+              <a class="more" href="launch-monitors.html">See launch monitors →</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">🎯</div>
+            <div class="card-body">
+              <h3>Rangefinders</h3>
+              <p>Laser and GPS options for knowing your number, at every budget.</p>
+              <a class="more" href="rangefinders.html">See rangefinders →</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-img">💪</div>
+            <div class="card-body">
+              <h3>Golf fitness gear</h3>
+              <p>Bands, medicine balls, and mobility tools for building rotation and power.</p>
+              <a class="more" href="golf-fitness.html">See golf fitness gear →</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="note">Always check the Amazon listing for current price, dimensions, and reviews before you buy.</p>
+      </div>
+    </section>
+
+    <!-- GIFTS -->
+    <section id="gifts" class="gift-band">
+      <div class="wrap">
+        <h2>Golf gift guides</h2>
+        <p class="section-intro">Shopping for a golfer? Start here.</p>
+        <div class="gift-links">
+          <a class="pill" href="gifts-under-50.html">Golf gifts under $50</a>
+          <a class="pill" href="gifts-for-dad.html">Golf gifts for dad</a>
+          <a class="pill" href="gifts-for-beginners.html">Gifts for new golfers</a>
+          <a class="pill" href="gifts-for-indoor-practice.html">Indoor practice gifts</a>
+          <a class="pill" href="stocking-stuffers.html">Golf stocking stuffers</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIPS -->
+    <section id="tips">
+      <div class="wrap">
+        <h2>Before you buy</h2>
+        <p class="section-intro">Three quick checks that save money and returns.</p>
+        <div class="tips">
+          <div class="tip">
+            <h3>Measure your space</h3>
+            <p>For nets and indoor swings, check ceiling height and side clearance with a full driver swing, not just the floor footprint.</p>
+          </div>
+          <div class="tip">
+            <h3>Match it to your weak spot</h3>
+            <p>Losing strokes on the green? A putting mat helps more than a new driver gadget. Buy for the part of your game that costs you the most.</p>
+          </div>
+          <div class="tip">
+            <h3>Pick gear you'll actually use</h3>
+            <p>The best training aid is the one that's easy to set up. If it takes 20 minutes to get out, it'll sit in the garage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="disclosure.html">Affiliate disclosure</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p><strong>Affiliate disclosure:</strong> Range Day Picks is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate, I earn from qualifying purchases. Prices and availability are accurate as of the date shown and are subject to change. The price on Amazon at the time of purchase applies.</p>
+      <p>Content on this site is for general information only. Check with a qualified professional before starting a new exercise program.</p>
+      <p>© 2026 Range Day Picks</p>
+    </div>
+  </footer>
+
+</body>
+</html>
