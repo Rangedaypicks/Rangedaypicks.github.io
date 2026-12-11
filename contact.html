@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Range Day Picks</title>
+  <meta name="description" content="Get in touch with Range Day Picks with product suggestions, broken links, or questions.">
+  <style>
+    :root {
+      --green: #1f5133;
+      --green-dark: #143a24;
+      --green-light: #e8f1ea;
+      --sand: #f6f1e6;
+      --gold: #8a6d3b;
+      --text: #1d2420;
+      --muted: #5b665f;
+      --white: #ffffff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text); background: var(--white); line-height: 1.65;
+    }
+    a { color: var(--green); }
+    img { max-width: 100%; display: block; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .narrow { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+
+    .disclosure-bar {
+      background: var(--green-dark); color: #dfe9e2;
+      font-size: 0.85rem; text-align: center; padding: 8px 20px;
+    }
+    header { border-bottom: 1px solid #e5e9e6; }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 16px; flex-wrap: wrap; }
+    .logo { font-weight: 800; font-size: 1.3rem; color: var(--green-dark); text-decoration: none; letter-spacing: -0.02em; }
+    .logo span { color: var(--gold); }
+    .nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; }
+    .nav a.link { text-decoration: none; color: var(--text); font-weight: 500; }
+    .nav a.link:hover { color: var(--green); }
+
+    .breadcrumb { font-size: 0.85rem; color: var(--muted); padding-top: 20px; }
+    .breadcrumb a { color: var(--muted); }
+
+    .page-hero { padding: 28px 0 40px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; font-weight: 700; color: var(--gold); }
+    .page-hero h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1.15; letter-spacing: -0.03em; color: var(--green-dark); margin-top: 8px; }
+    .page-hero p { font-size: 1.1rem; color: var(--muted); margin-top: 14px; }
+    .updated { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
+
+    .quick {
+      background: var(--green-light); border-radius: var(--radius);
+      padding: 24px 26px; margin-bottom: 48px;
+    }
+    .quick h2 { font-size: 1.15rem; color: var(--green-dark); margin-bottom: 10px; }
+    .quick ol { padding-left: 20px; }
+    .quick li { margin-bottom: 4px; }
+    .quick a { font-weight: 600; text-decoration: none; }
+    .quick a:hover { text-decoration: underline; }
+
+    .group-title {
+      font-size: 1.5rem; color: var(--green-dark); letter-spacing: -0.02em;
+      margin: 48px 0 6px; padding-top: 8px; border-top: 2px solid var(--green-light);
+    }
+    .group-intro { color: var(--muted); margin-bottom: 22px; }
+
+    .pick {
+      display: grid; grid-template-columns: 200px 1fr; gap: 24px;
+      border: 1px solid #e3e8e4; border-radius: var(--radius);
+      padding: 22px; margin-bottom: 22px; background: var(--white);
+    }
+    .pick-img {
+      background: var(--green-light); border-radius: 10px;
+      aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center;
+      font-size: 3.4rem; overflow: hidden;
+    }
+    .pick-img img { width: 100%; height: 100%; object-fit: contain; background: var(--white); }
+    .pick .num { font-size: 0.8rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 0.06em; }
+    .pick h3 { font-size: 1.25rem; margin: 2px 0 8px; color: var(--text); }
+    .pick p { color: var(--muted); margin-bottom: 10px; }
+    .best-for { font-size: 0.92rem; }
+    .best-for strong { color: var(--green-dark); }
+    .btn {
+      display: inline-block; margin-top: 8px; padding: 11px 22px; border-radius: 999px;
+      background: var(--green); color: var(--white); font-weight: 600; text-decoration: none;
+    }
+    .btn:hover { background: var(--green-dark); }
+
+    .tip-box {
+      background: var(--sand); border-radius: var(--radius);
+      padding: 22px 26px; margin: 40px 0;
+    }
+    .tip-box h2 { font-size: 1.15rem; color: var(--green-dark); margin-bottom: 8px; }
+    .tip-box ul { padding-left: 20px; color: var(--muted); }
+    .tip-box li { margin-bottom: 6px; }
+
+    .more { padding: 20px 0 60px; }
+    .more h2 { font-size: 1.3rem; color: var(--green-dark); margin-bottom: 14px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill { background: var(--white); border: 1px solid #e0d8c6; padding: 9px 16px; border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 500; }
+    .pill:hover { border-color: var(--green); color: var(--green); }
+
+    footer { background: var(--green-dark); color: #cfdcd3; padding: 40px 0; font-size: 0.9rem; }
+    footer a { color: var(--white); }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 18px; }
+    footer p { margin-bottom: 10px; max-width: 760px; }
+
+    @media (max-width: 640px) {
+      .pick { grid-template-columns: 1fr; }
+      .pick-img { max-width: 220px; }
+    }
+
+    .page { padding: 28px 0 70px; }
+    .page h1 { font-size: clamp(2rem, 4.5vw, 2.6rem); letter-spacing: -0.03em; color: var(--green-dark); margin: 8px 0 18px; line-height: 1.15; }
+    .page h2 { font-size: 1.3rem; color: var(--green-dark); margin: 34px 0 10px; }
+    .page p { margin-bottom: 14px; }
+    .page ul { padding-left: 22px; margin-bottom: 14px; }
+    .page li { margin-bottom: 6px; }
+    .lead { font-size: 1.15rem; color: var(--muted); }
+    .contact-card { background: var(--green-light); border-radius: var(--radius); padding: 24px 26px; margin: 20px 0; }
+    .contact-card a { font-weight: 700; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+
+  <div class="disclosure-bar">
+    As an Amazon Associate, I earn from qualifying purchases. This doesn't change the price you pay.
+  </div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="index.html">Range Day <span>Picks</span></a>
+      <nav>
+        <ul>
+          <li><a class="link" href="index.html#categories">Practice gear</a></li>
+          <li><a class="link" href="index.html#gifts">Gift guides</a></li>
+          <li><a class="link" href="index.html#tips">Buying tips</a></li>
+          <li><a class="link" href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="narrow">
+      <p class="breadcrumb"><a href="index.html">Home</a> › Contact</p>
+      <article class="page">
+        <p class="eyebrow">Contact</p>
+        <h1>Get in Touch</h1>
+        <p class="lead">Product suggestions, broken links, or questions about a pick are all welcome.</p>
+
+        <div class="contact-card">
+          <p>Email:</p>
+          <a href="mailto:rangedaypicks@gmail.com">rangedaypicks@gmail.com</a>
+        </div>
+
+        <h2>Good reasons to reach out</h2>
+        <ul>
+          <li>A link isn't working or goes to the wrong product</li>
+          <li>A product you'd recommend for one of the guides</li>
+          <li>A question about which gear fits your space or budget</li>
+        </ul>
+
+        <p>Range Day Picks is a small site, so replies may take a few days. Brand partnership or sponsorship inquiries are welcome too.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="disclosure.html">Affiliate disclosure</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p><strong>Affiliate disclosure:</strong> Range Day Picks is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate, I earn from qualifying purchases. Prices and availability are subject to change. The price on Amazon at the time of purchase applies.</p>
+      <p>Content on this site is for general information only. Check with a qualified professional before starting a new exercise program.</p>
+      <p>© 2026 Range Day Picks</p>
+    </div>
+  </footer>
+
+</body>
+</html>
